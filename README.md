@@ -17,7 +17,7 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 | Brand | Period | Scope |
 |---|---|---|
 | [HKK Zippers](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159) | 2024–2025 | US trademark name/logo applications, Brand Registry, market research, packaging, factory production, inbound logistics; 24-ASIN portfolio, 6–7 new product lines generating sales; US, Canada and Mexico marketplace sales |
-| [VIVUMAP](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259) | Mar–Jun 2026 | Amazon Brand Registry enrollment, product listings, A+ Content and Storefront design |
+| [VIVUMAP](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259) | Mar–Jun 2026 (Freelance) | Amazon Brand Registry enrollment, product listings, A+ Content and Storefront design |
 
 ## Case studies
 
@@ -34,7 +34,7 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 
 - **Manufacturer channel launch:** US trademark applications (name and logo), Amazon Brand Registry, market research, sales planning, retail packaging and carton design coordination, factory production orders, dimensional-weight and landed-cost analysis, shipment booking, FBA readiness, catalog and Brand Storefront.
 - **Market intelligence:** Seller Central Business Reports, Product Opportunity Explorer, Brand Analytics, Search Query Performance, competitor research, Helium 10.
-- **Growth:** Sponsored Products, Sponsored Brands, Sponsored Display, bidding and budget optimization, search and referral traffic, pricing and customer conversion.
+- **Growth:** Sponsored Products, Sponsored Brands, Sponsored Display, bidding and budget optimization, search and referral traffic, pricing and customer conversion. Previous retail experience managing Google Ads and Facebook Ads budgets of up to **USD 3,000/day at peak**.
 - **Operations:** FBA shipment coordination, inventory and replenishment, reconciliation, Account Health and Seller Support.
 - **Analytics:** Excel/Google Sheets, Python, product economics, ACoS/TACoS, customer behavior and campaign measurement.
 
@@ -44,11 +44,11 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 |---|---|
 | 2011–2013 | Chodientu.vn — E-commerce Sales Team Leader; merchant development, eBay/PayPal cross-border commerce and business payment integration |
 | 2014–2022 | AGO Gemstone — Sales Manager & E-commerce (AGO, SNJ jewelry); Google Ads, Facebook Ads, online press placements, multichannel sales and customer analytics; managed digital ad budgets up to USD 3,000/day during peak periods |
-| 2024–2025 | Hoan My Zipper — Amazon Operations Lead; End-to-end US channel launch: brand protection, factory production, packaging, logistics and marketplace operations |
-| Mar–Jun 2026 | VIVUMAP — Amazon Brand Registry enrollment, listings, A+ Content and Storefront design |
+| 2024–2025 | Hoan My Zipper — Amazon Operations Lead; end-to-end US channel launch: brand protection, factory production, packaging, logistics and marketplace operations |
+| Mar–Jun 2026 | VIVUMAP — freelance Amazon Brand Registry enrollment, listings, A+ Content and Storefront design |
 | 2024–2026 | Artificial Intelligence, UIT (VNU-HCM) — GPA 8.42/10; academic requirements completed |
 
-Information Technology, HCMUS (VNU-HCM), 2010. English: written communication for Seller Central and support cases; Vietnamese: native.
+Information Technology, HCMUS (VNU-HCM), 2010. Languages: Vietnamese (native), English.
 
 ## Amazon Ads Academy
 
