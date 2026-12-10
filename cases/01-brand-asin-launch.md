@@ -1,30 +1,31 @@
-# 01 · HKK Zippers — Amazon brand & ASIN launch
+# 01 · Amazon US manufacturer brand launch — end to end
 
-**24 ASINs managed · 6–7 new product lines launched and generating sales**
+**Hoan My Zipper · 2024–2025 · Amazon Operations Lead · [HKK Zippers Brand Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159)**
 
-![Brand launch workflow](../assets/launch-2024.svg)
+A Vietnamese garment-accessory manufacturer entering Amazon. I led the channel from US trademark applications for the brand name and logo, through Amazon Brand Registry, factory production, retail packaging, FBA logistics and ongoing marketplace operations.
 
-## Business context
+![End-to-end manufacturer brand launch](../assets/launch-2024.svg)
 
-As Amazon Operations Lead at Hoan My Zipper (2024–2025), I led the launch of a new brand on Amazon US, connecting the manufacturer's capabilities with marketplace demand. The brand generated orders from its first day of listing availability. I supported sales across the US, Canada and Mexico marketplaces.
+## What I delivered
 
-**Public project reference:** [HKK Zippers Amazon Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
-
-## Execution
-
-| Workstream | My contribution |
+| Stage | My work |
 |---|---|
-| Market selection | Research demand, price bands, competitor ASINs, keyword intent and product differentiation |
-| Product strategy | Select product lines, variations, launch quantities, packaging and price positioning |
-| Brand & catalog | Coordinate US trademark registration, Brand Registry, listings, A+ Content and Storefront |
-| FBA | Prepare shipments, monitor sellable stock and coordinate replenishment |
-| Acquisition | Sponsored Ads, search optimization, external discovery and launch promotions |
-| Performance | Analyze sessions, conversion, revenue, ad costs, customer feedback and availability by ASIN |
+| 01 · Brand protection | Managed US trademark applications for both the word mark and logo, then enrolled the brand in Amazon Brand Registry |
+| 02 · Market research | Evaluated product categories, competitors, market size, demand trends, pricing, keyword opportunities and competitive intensity to select launch lines |
+| 03 · Sales planning | Developed the Amazon sales plan, including product assortment, quantities, launch positioning, pricing and commercial scenarios |
+| 04 · Retail packaging | Coordinated packaging design for the US retail market; calculated unit-pack and shipping-carton dimensions, configurations and weights |
+| 05 · Factory production | Placed production orders with the factory and coordinated product and packaging requirements against the launch plan |
+| 06 · Pricing & inbound logistics | Evaluated freight costs based on actual and dimensional weight, FBA size/weight fee tiers and landed unit economics; booked inbound shipments and tracked their progress |
+| 07 · Launch & operations | Managed listings, A+ Content, Brand Storefront, Sponsored Ads, Vine, inventory monitoring, shipment follow-up and Seller Support |
 
-## Launch and growth measurement
+## Results
 
-The October 2024 launch report documents a coordinated promotion, Vine, brand/product advertising and traffic/purchase measurement program. I used query-level performance and shopper behavior to improve relevance and offer quality, then assessed profitability and available stock before changing advertising or replenishment plans.
+**24 ASINs managed · 6–7 new product lines launched and generating sales · Orders from the first day of listing availability · Sold across Amazon US, Canada and Mexico**
 
-A repeatable launch process connects customer demand, product economics, fulfillment readiness and ongoing optimization. For new ASINs, I separate discovery, shopper response and commercial contribution to decide whether to expand, iterate or stop a test.
+The distinguishing capability is coordinating the entire manufacturer-to-marketplace chain: product selection, brand protection, production, retail-ready packaging, landed economics, fulfillment and customer acquisition.
 
-**Operating focus:** select viable products, monitor demand and contribution, and allocate advertising and inventory as evidence develops.
+## Ongoing commercial management
+
+I tracked product-level traffic, conversion, advertising economics and inventory availability to refine assortment, replenishment and promotional decisions. The October 2024 launch report documented the initial promotional program, Vine, advertising and customer-funnel monitoring.
+
+Related work: [market intelligence](02-market-intelligence.md) · [FBA inventory and Seller Support](03-inventory-and-seller-support.md) · [replenishment planning](04-commercial-analysis.md).
