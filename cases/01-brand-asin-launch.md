@@ -1,4 +1,4 @@
-# 01 · Amazon US brand & ASIN launch
+# 01 · HKK Zippers — Amazon brand & ASIN launch
 
 **24 ASINs managed · 6–7 new product lines launched and generating sales**
 
@@ -6,7 +6,9 @@
 
 ## Business context
 
-As Amazon Marketplace Operations Lead at a Vietnamese garment-accessory manufacturer (2024–2025), I led the launch of a new brand on Amazon US, connecting the manufacturer's capabilities with marketplace demand. The brand generated orders from its first day of listing availability.
+As Amazon Operations Lead at Hoan My Zipper (2024–2025), I led the launch of a new brand on Amazon US, connecting the manufacturer's capabilities with marketplace demand. The brand generated orders from its first day of listing availability. I supported sales across the US, Canada and Mexico marketplaces.
+
+**Public project reference:** [HKK Zippers Amazon Store](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159).
 
 ## Execution
 
@@ -25,4 +27,4 @@ The October 2024 launch report documents a coordinated promotion, Vine, brand/pr
 
 A repeatable launch process connects customer demand, product economics, fulfillment readiness and ongoing optimization. For new ASINs, I separate discovery, shopper response and commercial contribution to decide whether to expand, iterate or stop a test.
 
-**AI extension:** ASIN opportunity scoring, launch demand forecasts and constraint-aware allocation of advertising and inventory.
+**Operating focus:** select viable products, monitor demand and contribution, and allocate advertising and inventory as evidence develops.

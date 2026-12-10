@@ -1,56 +1,65 @@
-# Truong Minh Hoang — Amazon & E-commerce Decision Intelligence
+# Truong Minh Hoang
 
-**10+ years in e-commerce · 24 ASINs on Amazon US · 5 Amazon Ads certifications · Python decision lab with automated tests**
+**Amazon Marketplace Manager · Brand Launch · PPC · FBA Operations**
 
-![Amazon marketplace operations and decision intelligence](assets/career-continuity.svg)
+[hoangtm3979@gmail.com](mailto:hoangtm3979@gmail.com) · Ho Chi Minh City, Vietnam (UTC+7) · Open to remote marketplace operations and launch roles.
 
-I bring hands-on marketplace operations, commercial analytics and applied AI together to make better decisions about products, customers, pricing, advertising and inventory. My experience spans merchant development, cross-border commerce, multichannel retail and launching a manufacturer's brand on Amazon US.
+**10+ years in e-commerce · 2 Amazon US brand projects · 24 ASINs managed · 5 Amazon Ads certifications**
 
-[Selected work](#selected-work) · [Amazon credentials](credentials/README.md) · [Run the Python lab](decision_lab/README.md)
+![E-commerce and Amazon career timeline](assets/career-continuity.svg)
 
-## Selected work
+I build and operate Amazon sales channels for manufacturers and brands, from market research and brand registration through listings, A+ Content, Storefront, PPC, FBA and day-to-day account operations. My background in multichannel retail, sales management and digital marketing helps connect marketplace execution to customer demand and commercial results.
+
+[Brand projects](#amazon-brand-projects) · [Case studies](#case-studies) · [Amazon Ads certificates (PDF)](credentials/README.md) · [Python decision tool](decision_lab/README.md)
+
+## Amazon brand projects
+
+| Brand | Period | Scope |
+|---|---|---|
+| [HKK Zippers](https://www.amazon.com/stores/HKKzippers/page/CB319CC6-CB76-40AC-995E-C8BFBDDF3159) | 2024–2025 | Manufacturer's Amazon channel launch, 24-ASIN portfolio, 6–7 new product lines generating sales; US, Canada and Mexico marketplace sales |
+| [VIVUMAP](https://www.amazon.com/stores/VIVUMAP/page/2AB4A1F9-5146-4462-B630-CEE14734D259) | Mar–Jun 2026 | Brand registration support, product listings, A+ Content and Storefront design |
+
+## Case studies
 
 | Case | Results / capabilities |
 |---|---|
-| [01 · Amazon brand & ASIN launch](cases/01-brand-asin-launch.md) | Managed 24 ASINs; launched 6–7 product lines that generated sales; Brand Registry, listings, A+ Content, PPC and FBA |
-| [02 · Market intelligence](cases/02-market-intelligence.md) | Research across herbal tea, dried fruit and spa categories; demand, competitor ASINs, search intent and product economics |
-| [03 · Inventory & Seller Support](cases/03-inventory-and-seller-support.md) | FBA exception response within approximately three hours; inventory reconciliation, account issues, review reporting and preventive controls |
-| [04 · Commercial decision analysis](cases/04-commercial-analysis.md) | Pricing, break-even ACoS, customer funnels, advertising allocation and working capital |
-| [05 · Decision Intelligence Lab](decision_lab/README.md) | Executable rule-based Python prototype on synthetic SKU data; six automated tests |
+| [01 · HKK brand & ASIN launch](cases/01-brand-asin-launch.md) | Built a new sales channel; launched product lines and managed brand, catalog, PPC and FBA |
+| [02 · Market intelligence](cases/02-market-intelligence.md) | 55-slide product opportunity analysis across herbal tea, dried fruit and spa categories |
+| [03 · FBA inventory & Seller Support](cases/03-inventory-and-seller-support.md) | Inventory reconciliation, account issues, review reporting and timely incident response |
+| [04 · Replenishment & commercial planning](cases/04-commercial-analysis.md) | Historical 2025 proposal: demand, pricing, packaging, logistics, margin and inventory planning |
+| [05 · VIVUMAP brand registration & catalog](cases/05-vivumap-brand-store.md) | Registration support, listing, A+ Content and Storefront design for a second brand |
+| [06 · PPC & inventory decision tool](decision_lab/README.md) | Self-built Python tool; contribution, stock-cover checks and six automated tests |
 
-## Marketplace execution
+## Marketplace skills
 
-![Launch workflow](assets/launch-2024.svg)
-
-- **Market intelligence:** Product Opportunity Explorer, Brand Analytics, Search Query Performance, Seller Central business reports, competitor and customer research, Helium 10.
-- **Growth:** positioning, competitive pricing, launch experiments, listing SEO, search and referral traffic, Sponsored Ads, conversion and customer behavior.
-- **Operations:** brand setup, catalog management, FBA shipment coordination, replenishment, inventory reconciliation and Seller Support.
-- **Commercial analytics:** contribution margin, ACoS/TACoS, customer value, demand and stock constraints, experiment design.
+- **Channel launch:** product research, brand registration, Brand Registry, catalog setup, keyword research, A+ Content and Brand Storefront.
+- **Market intelligence:** Seller Central Business Reports, Product Opportunity Explorer, Brand Analytics, Search Query Performance, competitor research, Helium 10.
+- **Growth:** Sponsored Products, Sponsored Brands, Sponsored Display, bidding and budget optimization, search and referral traffic, pricing and customer conversion.
+- **Operations:** FBA shipment coordination, inventory and replenishment, reconciliation, Account Health and Seller Support.
+- **Analytics:** Excel/Google Sheets, Python, product economics, ACoS/TACoS, customer behavior and campaign measurement.
 
 ## Career & education
 
 | Period | Experience |
 |---|---|
-| 2011–2013 | Chodientu.vn — B2B merchant development and marketplace sales; eBay/PayPal cross-border commerce and business payment integration |
-| 2014–2022 | AGO Gemstone / HNH — multichannel e-commerce, retail management, customer analytics and digital marketing |
-| 2024–2025 | Hoan My Zipper — Amazon US Marketplace Operations Lead & International Market Research |
-| 2024–2026 | Artificial Intelligence, UIT (VNU-HCM) — **GPA 8.42/10**, academic requirements completed |
-| 2026 onward | Applied AI and commercial decision intelligence |
+| 2011–2013 | Chodientu.vn — E-commerce Sales Team Leader; merchant development, eBay/PayPal cross-border commerce and business payment integration |
+| 2014–2022 | AGO Gemstone — Sales Manager & E-commerce (AGO, SNJ jewelry); Google Ads, Facebook Ads, online press placements, multichannel sales and customer analytics; managed digital ad budgets up to USD 3,000/day during peak periods |
+| 2024–2025 | Hoan My Zipper — Amazon Operations Lead; US channel launch, marketplace operations and international market research |
+| Mar–Jun 2026 | VIVUMAP — Amazon brand registration support, listings, A+ Content and Storefront design |
+| 2024–2026 | Artificial Intelligence, UIT (VNU-HCM) — GPA 8.42/10; academic requirements completed |
 
-Information Technology, HCMUS (VNU-HCM), 2010.
+Information Technology, HCMUS (VNU-HCM), 2010. English: written communication for Seller Central and support cases; Vietnamese: native.
 
 ## Amazon Ads Academy
 
 ![Five Amazon Ads Academy credentials](assets/amazon-ads-credentials.svg)
 
-[View all five certifications](credentials/README.md), awarded July 2025, with expiry dates in July 2027.
+[View/download five original certificates (PDF)](credentials/README.md). Awarded July 2025; expiry July 2027.
 
-## Applied AI direction
+## Python decision tool for marketplace operations
 
-![Decision intelligence architecture](assets/decision-architecture.svg)
+![PPC and inventory decision workflow](assets/decision-architecture.svg)
 
-I am developing decision-support methods for demand forecasting, ASIN opportunity evaluation, pricing, budget allocation and inventory risk. The current [Python baseline](decision_lab/README.md) combines unit economics and stock constraints with human review. Next: uncertainty-aware forecasting, backtesting and constrained optimization.
+I built a [Python tool](decision_lab/README.md) that compares expected contribution from advertising with stock cover and replenishment constraints. It runs on sample SKU data and includes six automated tests.
 
-Related projects: [AI engineering portfolio](https://github.com/hoangtm3979) · [Vietnamese product retrieval](https://github.com/hoangtm3979/plan01/tree/main/projects/snj-hybrid-rag-jewelry-advisor) · [Commerce chatbot design](https://github.com/hoangtm3979/plan01/tree/main/projects/intelligent-commerce-chatbot).
-
-*Portfolio visuals summarize selected historical work or labeled analytical examples; employer reports and account data remain confidential.*
+*Employer financial reports and account data remain confidential. Storefront links are public project references; visuals summarize the work performed.*

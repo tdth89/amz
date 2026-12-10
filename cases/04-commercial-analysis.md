@@ -1,44 +1,28 @@
-# 04 · Commercial decision analysis
+# 04 · Replenishment & commercial planning
 
-**Customer behavior · contribution economics · pricing · advertising · working capital**
+**2025 replenishment proposal · commercial feasibility · pricing · inventory and freight decisions**
 
-![Contribution sensitivity by conversion and CPC](../assets/contribution-sensitivity.svg)
+## Business context
 
-## Pricing and product economics
+At Hoan My Zipper I prepared a 20-slide replenishment proposal to guide additional Amazon inventory investment. The proposal combined actual selling signals with cost scenarios, customer conversion, shipping options and an assessment of product competitiveness.
 
-Start with customer willingness to pay, competitive offers, product differentiation and attainable demand. Evaluate price feasibility against landed cost, platform fees, returns and acquisition cost.
+## Analysis and recommendations
 
-Illustrative unit economics:
+| Decision | Work performed |
+|---|---|
+| Which products to replenish | Compared SKU-level customer response, conversion, existing sales signals, competitive differentiation and demand |
+| Pricing | Evaluated targeted price increases and product bundles against customer acceptance and margin |
+| Cost structure | Modeled product, packaging, import, freight, FBA, referral and return-related expenses |
+| Logistics | Assessed packaging dimension changes and sea freight as alternatives for reducing delivered unit cost |
+| Capital allocation | Prepared sales-volume, contribution and break-even scenarios before recommending order sizes |
+| Downside controls | Identified overstock, stockout, international transit, advertising cost and return risks; proposed monitoring and contingency options |
 
-| Item | USD per unit |
-|---|---:|
-| Selling price | 20.00 |
-| Landed cost | 5.00 |
-| Referral fee | 3.00 |
-| Fulfillment fee | 4.00 |
-| Returns allowance | 1.00 |
-| Pre-ad contribution | 7.00 |
+## Commercial deliverable
 
-Break-even ACoS = 35%. With 10% ad conversion and $0.50 CPC, expected ad-order contribution is $2; at 5% conversion it is −$3. These simplified examples assume one unit per order and exclude fixed overhead.
+A management proposal linking product selection, expected sales, landed economics and replenishment quantity, with alternative price and cost assumptions. The plan prioritized products with demonstrated customer response and considered the impact of increasing inventory or advertising on working capital.
 
-## Customer behavior and acquisition
+I approach replenishment as a business decision, not simply a forecast of units sold: demand, profitability, transit time and inventory exposure must support the same recommendation.
 
-Analyze discovery and conversion by query, ASIN, channel and time period: impressions → clicks → sessions → cart adds → purchases → returns and repeat purchases where measurable. Use consistent denominators and connect customer value to contribution rather than gross revenue.
+For a reproducible illustration of the economics, see the [PPC & inventory decision tool](../decision_lab/README.md).
 
-ACoS = advertising spend / attributed revenue; TACoS = advertising spend / total revenue. Combine these with marginal returns and incrementality experiments to prioritize advertising. Review traffic quality, conversion, product availability and margin before changing budget.
-
-## Working capital and competitive strategy
-
-The historical replenishment proposal considered packaging optimization, freight methods, platform fees, returns, price changes and break-even scenarios. Compare small-batch entry against larger replenishment orders, balancing unit-cost savings, stockout exposure, lead times and downside cash risk. Define decision triggers based on observed demand and economics.
-
-## Decision science roadmap
-
-| Problem | Method | Evaluation |
-|---|---|---|
-| Demand | Seasonal baseline → quantile forecasting | Rolling-origin forecast error, stockouts |
-| ASIN selection | Scorecard → learning to rank | Realized contribution |
-| Pricing | Scenario analysis → elasticity modeling | Margin and conversion response |
-| PPC | Break-even gate → constrained allocation | Incremental contribution and inventory limits |
-| Customer value | Cohort/funnel segmentation → predictive analytics | Calibration and experimental lift |
-
-[Run the Python decision baseline](../decision_lab/README.md).
+*Selected planning methods are summarized here; employer financial and SKU-level data are confidential.*

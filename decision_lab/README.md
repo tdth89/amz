@@ -1,6 +1,6 @@
-# 05 · Amazon Decision Intelligence Lab
+# 06 · PPC & inventory decision tool
 
-**Rule-based Python decision baseline · synthetic SKU data · six automated tests**
+**Self-built Python tool · sample SKU data · six automated tests**
 
 ![Decision architecture](../assets/decision-architecture.svg)
 
@@ -26,6 +26,8 @@ python -m unittest discover -s tests -v
 
 ## Calculations
 
+![Contribution sensitivity](../assets/contribution-sensitivity.svg)
+
 - Pre-ad contribution = price − landed cost − referral fee − fulfillment fee − returns allowance.
 - Break-even ACoS = pre-ad contribution / price.
 - Break-even CPC = pre-ad contribution × CVR.
@@ -34,7 +36,7 @@ python -m unittest discover -s tests -v
 
 Stock cover must exceed lead time plus the configured buffer (seven days by default). Input validation catches missing, invalid and nonfinite values. The model uses point estimates and single-unit orders; positive contribution metrics are evaluated alongside stock constraints.
 
-## Next experiments
+## Planned improvements
 
 1. Forecast intervals and rolling-origin backtesting.
 2. Incrementality and marginal contribution estimation.

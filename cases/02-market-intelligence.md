@@ -23,7 +23,7 @@ My February 2025 market research included a 55-slide product analysis covering h
 Synthetic inputs; contribution assumes one unit per order.
 
 | Candidate | Monthly query demand | Price | Pre-ad contribution | CVR | CPC | Expected contribution after ads |
-|---|---:|---:|---:|---:|---:|---:|---:|
+|---|---:|---:|---:|---:|---:|---:|
 | A | 10,000 | $20 | $7 | 10% | $0.50 | $2.00 |
 | B | 30,000 | $15 | $3 | 8% | $0.45 | −$2.63 |
 | C | 3,000 | $28 | $11 | 12% | $0.65 | $5.58 |
@@ -34,4 +34,4 @@ Expected contribution = pre-ad contribution − CPC / CVR. Candidate B has the l
 
 A product opportunity memo covering demand, target customer, competitive position, launch quantity, pricing, profitability and test criteria. Monitor actual outcomes by ASIN and query, then refine the opportunity score.
 
-**AI extension:** demand prediction, opportunity ranking and uncertainty-aware product selection.
+**Deliverable:** a product selection and launch recommendation with measurable validation criteria.

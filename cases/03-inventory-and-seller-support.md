@@ -33,4 +33,4 @@ I combine sales velocity, lead time, availability, aging fees, supplier terms, l
 
 At 30 days of stock cover, the product is below the 37-day protected horizon. Review inbound stock, lead time and contribution before replenishing or expanding PPC.
 
-**AI extension:** demand forecasting, stockout risk, exception prioritization and human-approved corrective actions.
+**Operating controls:** reconcile inventory events, review exceptions and maintain replenishment and aging-stock alerts.
