@@ -1,0 +1,5 @@
+sku,price,landed_cost,referral_fee,fulfillment_fee,return_allowance,cpc,cvr,stock,daily_demand,lead_time_days
+SYN-A,20,5,3,4,1,0.50,0.10,400,5,30
+SYN-B,20,5,3,4,1,0.50,0.10,50,5,30
+SYN-C,20,5,3,4,1,0.50,0.05,400,5,30
+SYN-D,20,5,3,4,1,0.50,,400,5,30
