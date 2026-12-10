@@ -25,4 +25,3 @@ I approach replenishment as a business decision, not simply a forecast of units 
 
 For a reproducible illustration of the economics, see the [PPC & inventory decision tool](../decision_lab/README.md).
 
-*Selected planning methods are summarized here; employer financial and SKU-level data are confidential.*
