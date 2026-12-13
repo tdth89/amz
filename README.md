@@ -63,6 +63,12 @@ Information Technology, HCMUS (VNU-HCM), 2010. Languages: Vietnamese (native), E
 
 I built a [Python tool](decision_lab/README.md) that compares expected contribution from advertising with stock cover and replenishment constraints. It runs on sample SKU data and includes six automated tests.
 
+### US FBA packaging calculator
+
+[Download the interactive calculator](https://raw.githubusercontent.com/tdth89/amz/main/fba.html) · [Fee assumptions and Python example](cases/07-profit-optimization.md#us-peak-fee-update)
+
+Save the HTML file and open it in a browser. The Vietnamese interface runs offline. Compare four packaging designs under US peak fulfillment fees, including the 3.5% surcharge.
+
 ### Packaging and profit simulation
 
 [Run the packaging case study](cases/07-profit-optimization.md) to see how a heavier retail pack can improve monthly profit by $2,104 in a synthetic 1,000-order scenario. The Python model compares four designs and rejects options that fail quality, capacity or margin checks.

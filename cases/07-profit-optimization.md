@@ -2,6 +2,23 @@
 
 **Packaging decision lab · Python 3.10+ · Synthetic zipper multipack · USD**
 
+## US peak fee update
+
+**Revised decision with the US peak schedule.** At 1,000 monthly orders, B earns $2,256 and C earns $2,218 after fixed costs. C crosses the 1.75 lb cutoff. Its $0.27 higher fulfillment fee costs $270 per month, which outweighs $218 in combined savings on materials, storage and ocean freight. A earns $454. Verify sealed pack measurements before committing to a redesign.
+
+[Calculator](../fba.html) · [Scenario](../data/packaging_peak.json) · [Rate data](../data/us_peak_2026.json) · [Python](../decision_lab/fba.py)
+
+```bash
+python -m decision_lab.profit data/packaging_peak.json
+python -m decision_lab.profit data/packaging_peak.json --sweep
+```
+
+The calculator uses the US core non-apparel, non-dangerous goods schedule from October 15, 2026 through January 14, 2027. Rates are a snapshot checked December 13, 2026. Columns represent prices below $10, $10 through $50 inclusive and above $50. The estimate includes a 3.5% fuel surcharge. Q4 storage uses $2.40 per cubic foot per month for standard and $1.40 for bulky. Change storage inputs for January. Extra-large, special programs, inventory surcharges, inbound placement and individual discounts require separate verification. Reconcile with Seller Central Fee Preview.
+
+Amazon sources include [fulfillment and surcharge](https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW), [size limits](https://sellercentral.amazon.com/gp/help/external/GG5KW835AHDJCH8W), [shipping weight](https://sellercentral.amazon.com/gp/help/external/GEVWP48HPBLEFJEY) and [storage](https://sellercentral.amazon.com/gp/help/external/GVZX6EAEL2KZ3SGA).
+
+## Original synthetic benchmark
+
 Which pack should go to a factory trial? At 1,000 orders per month, **C earns $2,104 more than A** in this simulation. Its advantage over B is just **$182 a month**. An additional $0.182 of damage or handling cost per order would erase that lead.
 
 [Python model](../decision_lab/profit.py) · [Editable assumptions](../data/packaging_demo.json) · [Tests](../tests/test_profit.py) · [PPC and inventory checks](../decision_lab/README.md)

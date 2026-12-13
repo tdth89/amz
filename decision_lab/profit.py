@@ -6,6 +6,8 @@ from itertools import permutations
 from math import prod
 from pathlib import Path
 
+from .fba import quote
+
 DEMO = Path(__file__).resolve().parents[1] / "data" / "packaging_demo.json"
 
 
@@ -69,11 +71,14 @@ def compare(config):
     box = dimensions(c["outer_carton_inner_in"])
     payload = number(c["max_payload_lb"], positive=True)
     sea = number(c["sea_per_carton"])
-    divisor = number(c["dim_divisor"], positive=True)
+    peak = c.get("fee_card") == "us_peak_2026"
+    if "fee_card" in c and not peak:
+        raise ValueError("Unsupported fee card")
+    divisor = Decimal(139) if peak else number(c["dim_divisor"], positive=True)
     carry = number(c["average_stock_days"]) * number(c["storage_per_cuft_month"]) / 30
     bands = [(number(limit, positive=True), number(fee))
-             for limit, fee in c["demo_fee_bands"]]
-    if not bands or any(a[0] >= b[0] for a, b in zip(bands, bands[1:])):
+             for limit, fee in c.get("demo_fee_bands", [])]
+    if (not peak and not bands) or any(a[0] >= b[0] for a, b in zip(bands, bands[1:])):
         raise ValueError("Weight limits must increase")
     rows, seen = [], set()
     for option in c["options"]:
@@ -86,6 +91,11 @@ def compare(config):
         units = capacity(box, size, payload, weight)
         billed = max(weight, prod(size) / divisor)
         fee = next((cost for limit, cost in bands if billed <= limit), None)
+        q = quote(price, size, weight) if peak else None
+        if peak:
+            fee = q["fee"] if q else None
+            if q:
+                billed = q["billable_lb"]
         reason = None
         if option["qa_passed"] is not True:
             reason = "QA_NOT_PASSED"
@@ -98,8 +108,11 @@ def compare(config):
             continue
 
         cartons = (n + units - 1) // units
+        storage = carry
+        if peak and q["tier"].endswith("bulky"):
+            storage = number(c["average_stock_days"]) * number(c["bulky_storage"]) / 30
         costs = dict(common, pack=number(option["pack"]), fulfillment=fee,
-                     storage=prod(size) / 1728 * carry, ocean=sea * cartons / n)
+                     storage=prod(size) / 1728 * storage, ocean=sea * cartons / n)
         # Charge full cartons once, including the last partially filled carton.
         before_ocean = price - sum(v for k, v in costs.items() if k != "ocean")
         contribution = before_ocean * n - sea * cartons
@@ -117,7 +130,7 @@ def compare(config):
         status = ("BELOW_TARGET" if margin < target else
                   "FIXED_COST_GAP" if profit <= 0 else "ELIGIBLE")
         rows.append(dict(id=name, status=status, units_per_carton=units, cartons=cartons,
-                         billable_lb=billed, costs_per_unit=costs, margin=margin,
+                         fulfillment_quote=q, billable_lb=billed, costs_per_unit=costs, margin=margin,
                          operating_profit=profit, contribution=contribution,
                          first_break_even_units=break_even,
                          max_tacos_for_target=margin + costs["ads"] / price - target))

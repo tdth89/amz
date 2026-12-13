@@ -1,0 +1,72 @@
+{
+  "sku": "SYN-ZIP-40",
+  "price": 40,
+  "monthly_orders": 1000,
+  "fixed_monthly": 2000,
+  "target_margin": 0.1,
+  "factory_per_unit": 7.2,
+  "referral_rate": 0.15,
+  "reserve_rate": 0.05,
+  "other_logistics_per_unit": 3.2,
+  "customs_per_unit": 1.2,
+  "ads": {
+    "tacos": 0.175
+  },
+  "average_stock_days": 45,
+  "storage_per_cuft_month": 2.4,
+  "outer_carton_inner_in": [
+    24,
+    16,
+    12
+  ],
+  "max_payload_lb": 30,
+  "sea_per_carton": 24,
+  "options": [
+    {
+      "id": "A",
+      "inches": [
+        12,
+        8,
+        4
+      ],
+      "lb": 1.5,
+      "pack": 0.8,
+      "qa_passed": true
+    },
+    {
+      "id": "B",
+      "inches": [
+        12,
+        8,
+        2.5
+      ],
+      "lb": 1.6,
+      "pack": 1.2,
+      "qa_passed": true
+    },
+    {
+      "id": "C",
+      "inches": [
+        12,
+        8,
+        2
+      ],
+      "lb": 1.8,
+      "pack": 0.9,
+      "qa_passed": true
+    },
+    {
+      "id": "D",
+      "inches": [
+        12,
+        8,
+        1
+      ],
+      "lb": 0.95,
+      "pack": 0.5,
+      "qa_passed": false
+    }
+  ],
+  "fee_card": "us_peak_2026",
+  "bulky_storage": 1.4
+}
