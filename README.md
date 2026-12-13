@@ -29,7 +29,7 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 | [04 · Replenishment & commercial planning](cases/04-commercial-analysis.md) | Historical 2025 proposal: demand, pricing, packaging, logistics, margin and inventory planning |
 | [05 · VIVUMAP brand registration & catalog](cases/05-vivumap-brand-store.md) | Amazon Brand Registry, listing, A+ Content and Storefront design for a second brand |
 | [06 · PPC & inventory decision tool](decision_lab/README.md) | Self-built Python tool; contribution, stock-cover checks and six automated tests |
-| [07 · Amazon Profit Optimization Engine](cases/07-profit-optimization.md) | Compare packaging designs, carton capacity, fulfillment bands, TACoS and break-even volume on synthetic data |
+| [07 · The best pack changes with the fee schedule](cases/07-profit-optimization.md) | Compare packaging designs, carton capacity, fulfillment bands, TACoS and break-even volume on synthetic data |
 | [08 · Shipment optimization](cases/08-shipment-optimization.md) | Explore price thresholds, carton size, replenishment cycles and container headroom |
 
 ## Marketplace skills
@@ -66,12 +66,8 @@ I built a [Python tool](decision_lab/README.md) that compares expected contribut
 
 ### US FBA packaging calculator
 
-[Download the interactive calculator](https://raw.githubusercontent.com/tdth89/amz/main/fba.html) · [Fee assumptions and Python example](cases/07-profit-optimization.md#us-peak-fee-update)
+**[Try the US FBA calculator →](https://tdth89.github.io/amz/fba.html)** · Compare packaging, fulfillment fees and monthly profit in your browser.
 
-Save the HTML file and open it in a browser. The Vietnamese interface runs offline. Compare four packaging designs under US peak fulfillment fees, including the 3.5% surcharge.
-
-### Packaging and profit simulation
-
-[Run the packaging case study](cases/07-profit-optimization.md) to see how a heavier retail pack can improve monthly profit by $2,104 in a synthetic 1,000-order scenario. The Python model compares four designs and rejects options that fail quality, capacity or margin checks.
+[Case 07](cases/07-profit-optimization.md) shows how C’s $182 monthly lead becomes a $38 advantage for B under peak fees and Q4 storage. [Case 08](cases/08-shipment-optimization.md) tests how shipment size changes the decision.
 
 *Employer financial reports and account data remain confidential. Storefront links are public project references; visuals summarize the work performed.*

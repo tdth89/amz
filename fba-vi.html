@@ -1,0 +1,102 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US FBA · Cao điểm 2026 (hết ngày 14/01/2027)</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.55 system-ui;color:#152f41;background:#f1f4f6;max-width:1090px;margin:auto;padding:18px;font-variant-numeric:tabular-nums}header,section{padding:22px;border-radius:16px;background:white;margin-bottom:14px}header{background:#123448;color:white}h1,h2,p{margin:6px 0 12px}h1{font-size:clamp(23px,4vw,36px)}h2{font-size:20px}header small{letter-spacing:.13em;color:#a2f0ce}#summary{font-size:19px;color:#a2f0ce}#inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(143px,1fr));gap:12px}label{font-size:13px;color:#385765}input,select,button{font:inherit;font-size:16px;padding:8px;color:#163b4d;border-radius:7px;border:1px solid #bbcfda;background:#f6fafb;width:100%}button{width:auto;cursor:pointer;background:#006451;color:white;border:0;margin:4px}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap}td,th{padding:9px;border-bottom:1px solid #dde6e9}th{font-size:13px;color:#476374}td input{min-width:72px}input[type=checkbox]{width:21px;height:21px;accent-color:#076953}.scroll{overflow:auto}b,a{color:#006451}small{font-size:13px}.bar{background:#dee9ed;height:10px;border-radius:6px;margin:4px 0 10px}.bar div{height:100%;border-radius:6px}#err{color:#ad3522}summary{cursor:pointer}tr.win{background:#dcf8e9}input:invalid{border:2px solid #cc5533}@media(max-width:580px){body{padding:8px}section,header{padding:14px}#inputs{grid-template-columns:1fr 1fr}td,th{padding:6px}}
+</style>
+<header><a style="float:right;color:white" href="fba.html" lang="en">English</a><small>AMAZON US &nbsp; / &nbsp; Cao điểm 2026 (hết ngày 14/01/2027)</small><h1>Chọn phương án đóng gói</h1><div id="summary" aria-live="polite"></div></header>
+<section><h2>01 · Chi phí và sản lượng</h2><p>Ví dụ zipper giả lập. Giá trị bằng USD, kích thước bằng inch, cân nặng bằng lb. Một đơn gồm một gói.</p>
+<form id="calc"><div id="inputs"></div><h2>02 · Gói bán lẻ</h2>
+<div class="scroll"><table><thead><tr><th>Mã</th><th>Dài</th><th>Rộng</th><th>Cao</th><th>lb</th><th>Bao bì $</th><th>Đạt QA</th></tr></thead><tbody id="packs"></tbody></table></div>
+<p><small>QA là kiểm tra chất lượng. Bỏ chọn để loại mẫu. Trong chế độ CPC, chi phí Ads mỗi đơn = CPC × tỷ lệ đơn Ads ÷ CVR.</small></p>
+<button type="submit">So sánh lợi nhuận</button><button type="reset">Đặt lại</button></form><b id="err"></b></section>
+<section id="out"><h2>03 · Lãi vận hành tháng</h2><div id="chart"></div><div class="scroll"><table><thead><tr><th>Mã</th><th>Nhóm phí</th><th>lb tính phí</th><th>Gốc</th><th>Phụ thu</th><th>FBA $</th><th>Kho/gói</th><th>Gói/thùng</th><th>Thùng</th><th>Biên góp</th><th>Lãi tháng</th></tr></thead><tbody id="rows"></tbody></table></div><p id="note"></p></section>
+<section><details><summary><b>Biểu phí giao hàng cơ bản · USD trước phụ thu 3,5%</b></summary><div class="scroll"><table id="fees"></table></div>
+<p>Large Standard trên 3 lb cộng 0,08 USD cho mỗi 4 oz vượt 3 lb, làm tròn lên. Bulky cộng 0,38 USD mỗi lb vượt lb đầu, làm tròn lên.</p></details>
+<p>Hàng thường ngoài may mặc, Small/Large Standard và Small/Large Bulky. Kho cơ bản quý IV theo ft³/tháng. Nếu giao tháng 1 hãy thay đơn giá kho. Không gồm phí tồn lâu, phí tồn thấp, phụ phí sử dụng kho hay chiết khấu riêng. Kiểm tra lại bằng Fee Preview trước khi giao hàng.</p>
+<small><a href="https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW">Amazon US · Phí giao</a> · <a href="https://sellercentral.amazon.com/gp/help/external/GG5KW835AHDJCH8W">Kích thước</a> · <a href="https://sellercentral.amazon.com/gp/help/external/GVZX6EAEL2KZ3SGA">Phí kho</a></small></section>
+<script>
+if(new Date().toISOString().slice(0,10)>'2027-01-14')document.querySelector('header small').prepend('Biểu phí đã hết hiệu lực · ');
+
+const card={"small":[[2.62,3.51,3.77],
+[2.68,3.61,3.87],
+[2.76,3.65,3.91],
+[2.86,3.74,4],
+[2.98,3.89,4.15],
+[3.03,3.99,4.25],
+[3.14,4.13,4.39],
+[3.17,4.18,4.44]],"large":[[3.15,3.97,4.23],
+[3.39,4.21,4.47],
+[3.66,4.48,4.74],
+[4.07,4.89,5.15],
+[4.52,5.34,5.6],
+[4.91,5.73,5.99],
+[5.07,5.89,6.15],
+[5.33,6.15,6.41],
+[5.47,6.29,6.55],
+[5.67,6.49,6.75],
+[5.84,6.66,6.92],
+[6.26,7.08,7.34],
+[6.69,7.51,7.77]],"bulky":[[7.82,8.59,8.59],
+[9.62,10.39,10.39]],"surcharge":0.035};
+function quote(p,d,w){
+ const [a,b,c]=[...d].sort((x,y)=>y-x),j=p<10?0:p<=50?1:2;
+ let lb=Math.max(w,a*b*c/139),tier,base;
+ if(a<=15&&b<=12&&c<=.75&&w<=1){
+  tier='Small standard';lb=w;base=card.small[Math.ceil(w*8)-1][j]
+ }else if(a<=18&&b<=14&&c<=8&&lb<=20){
+  tier='Large standard';const n=Math.ceil(lb*4);
+  base=card.large[Math.min(n,13)-1][j]+.08*Math.max(0,n-12)
+ }else{
+  lb=Math.max(w,a*Math.max(2,b)*Math.max(2,c)/139);
+  if(a>59||b>33||c>33||a+2*(b+c)>130||lb>50)return null;
+  const i=a<=37&&b<=28&&c<=20?0:1;
+  tier=i?'Large bulky':'Small bulky';base=card.bulky[i][j]+.38*(Math.ceil(lb)-1)
+ }
+ return {tier,lb,base,fee:Math.round(base*(1+card.surcharge)*100+1e-8)/100}
+}
+function solve(x,d,w,pack){
+ const q=quote(x.price,d,w);
+ if(!q)return 'Ngoài bảng phí';
+ const grid=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+ const units=Math.min(Math.floor(x.limit/w+1e-10),Math.max(...grid.map(r=>r.reduce((n,j,i)=>n*Math.floor([x.l,x.b,x.h][i]/d[j]+1e-10),1))));
+ if(!units)return 'Không vừa thùng hoặc vượt tải';
+ const cartons=Math.ceil(x.n/units);
+ const storage=d[0]*d[1]*d[2]/1728*x.days/30*(q.tier.endsWith('bulky')?x.bulky:x.storage);
+ const ads=x.mode?x.cpc*x.share/x.cvr:x.price*x.tacos/100;
+ const cm=(x.price*(1-(x.ref+x.reserve)/100)-x.goods-x.tax-x.other-ads-pack-q.fee-storage)*x.n-cartons*x.sea;
+ return {...q,units,cartons,storage,margin:cm/(x.n*x.price),profit:cm-x.fixed}
+}
+const el=id=>document.getElementById(id);
+const defs=[
+['price','Giá bán',40,.01],['n','Đơn mỗi tháng',1000,1],['goods','Giá nhà máy/gói',7.2],['fixed','Cố định/tháng',2000],
+['ref','Hoa hồng %',15],['reserve','Dự phòng %',5],['target','Biên góp tối thiểu %',10],['tax','Thuế, hải quan/gói',1.2],
+['other','Logistics khác/gói',3.2],['sea','Cước biển/thùng',24],['days','Ngày tồn kho',45],['storage','Kho standard',2.4],['bulky','Kho bulky',1.4],
+['l','Thùng · dài',24,.01],['b','Thùng · rộng',16,.01],['h','Thùng · cao',12,.01],['limit','Tải hàng/thùng lb',30,.01],
+['tacos','TACoS %',17.5],['cpc','CPC $',.9],['cvr','CVR Ads %',15,.01],['share','Đơn Ads %',30]];
+function field(k,v,min=0){
+ return '<input required type="number" id="'+k+'" step="'+(k==='n'?1:'any')+'" min="'+min+'" max="'+(['target','ref','reserve','share','cvr','tacos'].includes(k)?100:1e8)+'" value="'+v+'">'
+}
+el('inputs').innerHTML=defs.map(([k,t,v,m])=>'<label>'+t+field(k,v,m)+'</label>').join('')+'<label>Cách tính Ads<select id="mode"><option value="0">TACoS</option><option value="1">CPC và CVR</option></select></label>';
+const ids=['A','B','C','D'];
+el('packs').innerHTML=[[12,8,4,1.5,.8],[12,8,2.5,1.6,1.2],[12,8,2,1.8,.9],[12,8,1,.95,.5]].map((v,i)=>'<tr><td>'+ids[i]+'</td>'+v.map((n,j)=>'<td>'+field(ids[i]+j,n,j===4?0:.001)+'</td>').join('')+'<td><input type="checkbox" id="'+ids[i]+'" '+(i<3?'checked':'')+'></td></tr>').join('');
+const fmt=x=>x.toFixed(2);
+function draw(){
+ const mode=+el('mode').value;
+ for(const k of ['cpc','cvr','share'])el(k).disabled=!mode;
+ el('tacos').disabled=!!mode;
+ el('out').hidden=!el('calc').checkValidity();
+ if(el('out').hidden){el('summary').textContent='Kiểm tra lại các ô nhập';return}
+ const x=Object.fromEntries(defs.map(([k])=>[k,+el(k).value]));x.mode=mode;
+ const data=ids.map(id=>{const a=[0,1,2,3,4].map(j=>+el(id+j).value);
+ const r=el(id).checked?solve(x,a.slice(0,3),a[3],a[4]):'Chưa đạt QA';
+ return typeof r==='string'?{id,error:r}:{id,...r}});
+ const ok=data.filter(r=>!r.error),best=ok.filter(r=>r.margin+1e-12>=x.target/100&&r.profit>1e-8).sort((a,b)=>b.profit-a.profit)[0];
+ el('summary').textContent=best?'Đề xuất thử mẫu '+best.id+'  ·  $'+fmt(best.profit)+'/tháng  ·  biên góp '+fmt(best.margin*100)+'%':'Chưa có mẫu đạt cả mục tiêu biên góp và lãi dương';
+ const max=Math.max(1,...ok.map(r=>Math.abs(r.profit)));
+ el('chart').innerHTML=ok.map(r=>r.id+' · $'+fmt(r.profit)+'<div class="bar"><div style="width:'+100*Math.abs(r.profit)/max+'%;background:'+(r.profit<0?'#ab4135':r===best?'#007560':'#7396ae')+'"></div></div>').join('');
+ el('rows').innerHTML=data.map(r=>'<tr class="'+(r===best?'win':'')+'"><td>'+r.id+'</td>'+(r.error?'<td colspan="10">'+r.error+'</td>':[r.tier,fmt(r.lb),fmt(r.base),fmt(r.fee-r.base),fmt(r.fee),fmt(r.storage),r.units,r.cartons,fmt(100*r.margin)+'%',fmt(r.profit)].map(t=>'<td>'+t+'</td>').join(''))+'</tr>').join('');
+ el('note').textContent='Doanh thu $'+fmt(x.price*x.n)+'. Mỗi thùng bắt đầu đều tính đủ cước. Biên góp đã trừ dự phòng. Lãi tháng đã trừ chi phí cố định một lần, chưa trừ lãi vay và thuế thu nhập.';
+}
+el('fees').innerHTML='<tr><th>Bậc</th><th>Dưới $10</th><th>$10–50</th><th>Trên $50</th></tr>'+['small','large','bulky'].map(k=>card[k].map((a,i)=>'<tr><td>'+(k==='bulky'?['Small bulky','Large bulky'][i]:k==='large'&&i===12?'Large >3 đến 20 lb':k+' ≤ '+(i+1)*(k==='small'?2:4)+' oz')+'</td>'+a.map(v=>'<td>'+fmt(v)+'</td>').join('')+'</tr>').join('')).join('');
+el('calc').oninput=draw;el('calc').onsubmit=e=>{e.preventDefault();draw();el('out').scrollIntoView()};el('calc').onreset=()=>setTimeout(draw,0);draw()
+</script></html>
