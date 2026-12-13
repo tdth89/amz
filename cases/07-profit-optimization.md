@@ -1,16 +1,18 @@
 # 07 · The best pack changes with the fee schedule
 
-In July 2024, I spent about a week comparing zipper packaging by hand. I rebuilt the decision with synthetic data.
+In July 2024, I spent about a week comparing zipper packaging by hand. I reconstructed that decision using synthetic costs and demand.
 
-**Which pack should go to a factory trial at 1,000 orders per month?** C wins with illustrative fees. B wins under the US peak 2026 schedule with Q4 storage.
+**Which pack should go to a factory trial?** At $40 per pack and 1,000 orders a month, C leads under illustrative rates. B leads under peak rates with the original designs.
 
-| Monthly operating profit at $40 per order | A | B | C | Winner |
+| Modeled monthly operating profit | A | B | C (1.80 lb) | Lead |
 |---|---:|---:|---:|---|
 | Illustrative fulfillment and storage | $684 | $2,606 | $2,788 | C by $182 |
-| Peak 2026 and Q4 storage | $454 | $2,256 | $2,218 | B by $38 |
+| US peak 2026 and Q4 storage | $454 | $2,256 | $2,218 | B by $38 |
 
-Under peak rates, C saves $300 on materials and $100 on storage. Seven extra cartons cost $168 in ocean freight, leaving **$232**. At 1.80 lb, C crosses the 1.75 lb threshold and costs $0.27 more per order in fulfillment. That adds $270 a month, giving B its **$38 lead**.
+Under peak rates, C saves $300 on materials and $100 on storage versus B. Seven extra cartons cost $168, leaving $232 in savings. C pays $270 more in fulfillment, giving B a **$38 lead**.
 
-Try reducing C to 1.75 lb in the calculator. Confirm the sealed weight and quality before switching.
+**Factory trial: reduce C by 0.8 oz to 1.75 lb.** With dimensions and costs unchanged, the FBA fee falls from $6.37 to $6.10. A 30 lb payload now fits 17 packs instead of 16. Shipping 59 cartons instead of 63 saves another $96. Monthly profit rises to **$2,584**, up **$366** versus the original C and **$328** ahead of B.
 
-**[Try the FBA calculator →](https://tdth89.github.io/amz/fba.html)** · [Model and assumptions](../decision_lab/README.md)
+Test sealed samples below the cutoff to allow for weight variation. At 1,000 orders, an extra $0.328 per pack in redesign costs or losses would erase the advantage over B.
+
+**[Try C at 1.75 lb →](https://tdth89.github.io/amz/fba.html)** · [Model and assumptions](../decision_lab/README.md#07--packaging-and-profit)

@@ -10,6 +10,10 @@ class ShipmentTest(unittest.TestCase):
         self.assertEqual([rows[0][k] for k in ("design", "days", "cartons", "profit_month")],
                          ["C", 51, 1063, 50714.12])
         self.assertEqual(rows[1]["profit_month"], 50684.10)
+        best_b = next(row for row in rows if row["design"] == "B")
+        self.assertEqual(best_b["profit_month"], 49297.10)
+        self.assertEqual(rows[0]["cbm"], 59.855)
+        self.assertEqual(rows[1]["days"], 50)
 
     def test_storage(self):
         self.assertEqual(max(r["days"] for r in plans(limit=20000)), 45)

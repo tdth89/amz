@@ -51,7 +51,7 @@ Stock cover must exceed lead time plus the configured buffer (seven days by defa
 
 The peak example favors B by $38 per month. The original example below uses a different fulfillment schedule and storage rate. All commands run from the repository root.
 
-**Next rate card.** Add a dated January 2027 option after verifying the US standard and bulky tiers, weight rules and surcharge. Test both sides of every cutoff in Python and HTML. Preserve the peak snapshot for comparison.
+**Next rate card.** The [US fee changes](https://sellercentral.amazon.com/help/hub/reference/external/GMUTB89XM7AATPR3) take effect January 15, 2027. Add a separate option after verifying the US standard and bulky tiers, weight rules and surcharge. Test both sides of every cutoff in Python and HTML. Preserve the peak snapshot for comparison.
 
 ```bash
 python -m decision_lab.profit data/packaging_peak.json
@@ -124,6 +124,10 @@ In the last row C still earns a profit, but its contribution falls to 7.47%. The
 - **Break-even.** Find the first positive order count covering fixed costs and whole-carton charges. Profit may dip again each time another carton is opened. C first breaks even at 421 orders. Its maximum TACoS for the contribution target at 1,000 orders is 19.47%.
 - **Scope.** The model enumerates supplied designs and ranks eligible options by modeled operating profit before interest and income tax. It uses no seller accounts, employer records or live marketplace data. Forecasting, price elasticity and automated ad bidding are outside this sample.
 
+### Two independent weight thresholds
+
+Hold C at 12 × 8 × 2 inches. Dimensional weight is about 1.38 lb. The 30 lb payload permits 17 packs at or below 30/17 ≈ 1.7647 lb. The lower fulfillment rate requires billable weight at or below 1.75 lb. At 1.76 lb only freight improves, raising monthly profit to $2,314. At 1.75 lb both savings apply and profit reaches $2,584. The spreadsheet-style calculator holds all other inputs fixed.
+
 ## 08 · Shipment optimization
 
 1. A light eligible pack at $9.99 contributes $1.733 after 15% referral, 15% TACoS, $3.26 fulfillment and $2 other costs. At $10 the modeled fee jumps to $4.11. At $11.49 the pack contributes $1.933 and needs 897 sales to match 1,000 at $9.99. Validate price-specific conversion before changing the listing.
@@ -143,6 +147,8 @@ Open plans.csv in a spreadsheet. Each row is one feasible design, carton and cyc
 |50 days|16,667|1,042|58.673|$50,684.10|
 
 The extra day earns $30.02 per 30 days. Prefer 50 days if the additional expected monthly cost of tighter loading exceeds that gain. Confirm actual loading and weight with the forwarder.
+
+The 450 candidates comprise five pack/carton combinations × 90 cycles, each priced at its least expensive modeled freight mode. With the original weights, the best B plan earns $49,297.10 per 30 days versus $50,714.12 for C. The resulting $1,417.02 gap applies only to these inputs.
 
 ## Audit the assumptions
 

@@ -29,6 +29,23 @@ class PeakFees(unittest.TestCase):
         self.assertEqual([r["operating_profit"] for r in report["designs"][:3]],
                          [454, 2256, 2218])
 
+    def test_case_07_carton_and_fee_thresholds(self):
+        config = load(DEMO.with_name("packaging_peak.json"))
+        pack = next(p for p in config["options"] if p["id"] == "C")
+        for weight, capacity, cartons, fee, profit in [
+            ("1.80", 16, 63, "6.37", 2218),
+            ("1.76", 17, 59, "6.37", 2314),
+            ("1.75", 17, 59, "6.10", 2584),
+        ]:
+            with self.subTest(weight=weight):
+                pack["lb"] = D(weight)
+                rows = {r["id"]: r for r in compare(config)["designs"]}
+                c = rows["C"]
+                self.assertEqual((c["units_per_carton"], c["cartons"]), (capacity, cartons))
+                self.assertEqual(c["fulfillment_quote"]["fee"], D(fee))
+                self.assertEqual(c["operating_profit"], profit)
+                self.assertEqual(rows["B"]["operating_profit"], 2256)
+
     def test_embedded_card(self):
         html = (DEMO.parents[1] / "fba.html").read_text(encoding="utf8")
         data = html.split("const card=")[1].split(";")[0]
