@@ -30,6 +30,7 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 | [05 · VIVUMAP brand registration & catalog](cases/05-vivumap-brand-store.md) | Amazon Brand Registry, listing, A+ Content and Storefront design for a second brand |
 | [06 · PPC & inventory decision tool](decision_lab/README.md) | Self-built Python tool; contribution, stock-cover checks and six automated tests |
 | [07 · Amazon Profit Optimization Engine](cases/07-profit-optimization.md) | Compare packaging designs, carton capacity, fulfillment bands, TACoS and break-even volume on synthetic data |
+| [08 · Shipment optimization](cases/08-shipment-optimization.md) | Explore price thresholds, carton size, replenishment cycles and container headroom |
 
 ## Marketplace skills
 
