@@ -29,6 +29,7 @@ I take manufacturer brands onto Amazon US end to end: US trademark applications 
 | [04 · Replenishment & commercial planning](cases/04-commercial-analysis.md) | Historical 2025 proposal: demand, pricing, packaging, logistics, margin and inventory planning |
 | [05 · VIVUMAP brand registration & catalog](cases/05-vivumap-brand-store.md) | Amazon Brand Registry, listing, A+ Content and Storefront design for a second brand |
 | [06 · PPC & inventory decision tool](decision_lab/README.md) | Self-built Python tool; contribution, stock-cover checks and six automated tests |
+| [07 · Amazon Profit Optimization Engine](cases/07-profit-optimization.md) | Compare packaging designs, carton capacity, fulfillment bands, TACoS and break-even volume on synthetic data |
 
 ## Marketplace skills
 
@@ -61,5 +62,9 @@ Information Technology, HCMUS (VNU-HCM), 2010. Languages: Vietnamese (native), E
 ![PPC and inventory decision workflow](assets/decision-architecture.svg)
 
 I built a [Python tool](decision_lab/README.md) that compares expected contribution from advertising with stock cover and replenishment constraints. It runs on sample SKU data and includes six automated tests.
+
+### Packaging and profit simulation
+
+[Run the packaging case study](cases/07-profit-optimization.md) to see how a heavier retail pack can improve monthly profit by $2,104 in a synthetic 1,000-order scenario. The Python model compares four designs and rejects options that fail quality, capacity or margin checks.
 
 *Employer financial reports and account data remain confidential. Storefront links are public project references; visuals summarize the work performed.*
