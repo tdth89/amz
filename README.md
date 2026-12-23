@@ -1,3 +1,7 @@
+## AMZ Command — Operations & Decision Intelligence
+
+[Open the synthetic operations dashboard](command/index.html). Three views: Operations Overview, ASIN Performance Terminal and ASIN Intelligence. Static demo; no Amazon API connection. See [metric definitions and limitations](docs/command.md).
+
 # Truong Minh Hoang
 
 **E-commerce & Marketplace Manager · Commercial Analytics · Growth & Operations**
