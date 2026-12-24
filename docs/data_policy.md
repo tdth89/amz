@@ -1,3 +1,3 @@
-# Data policy
+# Data sources
 
-All executable examples use independently generated synthetic inputs or explicitly identified public fee schedules. No employer reports, actual ASIN-level performance, supplier costs, shipment labels, customer records, or account exports are included in the new modules. Do not reconstruct private data by scaling or perturbing actual records. Public brand references in the existing career portfolio are distinct from synthetic experiments. Review legacy assets and credentials before public release. Synthetic results are not historical employer outcomes. No Seller Central credentials or automated account changes are required.
+Executable examples use synthetic inputs and identified public fee schedules.
