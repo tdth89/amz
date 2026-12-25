@@ -4,6 +4,10 @@ Marketplace operations dashboard and commercial analytics toolkit.
 
 [Operations dashboard](https://tdth89.github.io/amz/command/) · [FBA calculator](https://tdth89.github.io/amz/fba.html) · [Python decision lab](decision_lab/README.md)
 
+[Interactive inventory and PPC lab](https://tdth89.github.io/amz/lab/) · [Python models, assumptions and tests](lab/README.md)
+
+Explore 10,000 demand paths and a matched PPC holdout with 36 synthetic pairs. The lab uses a separate Python environment.
+
 ## Features
 
 | Component | Scope |

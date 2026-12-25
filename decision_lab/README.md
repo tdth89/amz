@@ -41,7 +41,7 @@ Stock cover must exceed lead time plus the configured buffer (seven days by defa
 ## Planned improvements
 
 1. Forecast intervals and rolling-origin backtesting.
-2. Incrementality and marginal contribution estimation.
+2. Validate the [matched PPC experiment](../lab/README.md) on independent campaign clusters.
 3. Constrained multi-SKU budget allocation.
 4. Decision evaluation against contribution, availability and risk.
 
@@ -157,3 +157,7 @@ Each sale leaves $13.40 after $7.20 production, $1.20 customs, $3.20 other logis
 Allow 30 lb of contents, add 0.5 in per dimension and 0.6 kg per carton. Treat partial cartons as full for transport. Compare LCL ($150 per revenue ton, minimum one), FCL ($6,000 per 60 m³ and 20 t usable) and a mixed load ($200 extra). Add $350 per dispatch and $2 per carton. Multiply by monthly demand divided by batch. Storage uses $2.40 per cubic foot per month on half a batch plus safety stock. Peak stock cannot exceed 50,000 units by default.
 
 This steady-state screen omits exact pallet layout, financing, aged inventory, placement surcharges and demand uncertainty. Check [Amazon fees](https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW) and obtain carrier quotes before use. Backtest forecasts by time and rerun with low and high demand. Require human approval before booking.
+
+## 09–10 · Inventory risk and PPC incrementality
+
+[Interactive scenarios](https://tdth89.github.io/amz/lab/) · [Reproduction guide](../lab/README.md)
