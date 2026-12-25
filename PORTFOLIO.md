@@ -83,4 +83,3 @@ Technical toolkit: Python, SQL, machine learning, statistical analysis, e-commer
 ## Professional links
 
 - [Amazon operations and commercial analytics repository](https://github.com/tdth89/amz)
-- [AI and machine learning profile](https://github.com/hoangtm3979)
