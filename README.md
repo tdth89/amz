@@ -8,6 +8,8 @@ Marketplace operations dashboard and commercial analytics toolkit.
 
 Explore 10,000 demand paths and a matched PPC holdout with 36 synthetic pairs. The lab uses a separate Python environment.
 
+[Short-history demand forecasting](forecasting/README.md) · Chronos-Bolt Small, moving averages and carton-level Newsvendor decisions across 20 synthetic cohorts.
+
 ## Features
 
 | Component | Scope |

@@ -33,3 +33,7 @@ Design a 28-day matched experiment. Group substitute ASINs and shared campaigns 
 Primary outcome per cluster is total paid and organic units times pre-ad unit contribution less spend. Estimate the equal-weight mean of treatment minus control across independent pairs. Use a two-sided paired t interval with n−1 degrees of freedom. Planning assumes a $20 minimum meaningful effect and $40 paired standard deviation, giving 34 pairs at 80% power and 5% significance. Replace both assumptions with business thresholds and historical variance before launch. Defer if independent clusters are scarce.
 
 The generator assigns one of two synthetic clusters per pair to receive seven extra units for $40 incremental spend (seed 2027). The built-in effect is $9. Across 36 pairs, sampling variation yields −$1.31 with a 95% interval of −$20.32 to $17.71. Retain the control budget. Only review expansion when the lower bound exceeds zero and inventory clears the service gate. Reverse if the upper bound is negative. The spend selector holds units fixed, a cost sensitivity check only.
+
+## 11 · Short-history replenishment
+
+[Compare Chronos-Bolt and moving averages under the same inventory policy](../forecasting/README.md).
