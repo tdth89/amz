@@ -5,34 +5,76 @@
 </style>
 <small>AMZ COMMAND &nbsp; / &nbsp; TRUONG MINH HOANG &nbsp; / &nbsp; SYNTHETIC DATA</small>
 <h1>Protect availability before scaling ads</h1>
-<p>Two independent scenarios. Change the assumptions to see when the recommendation changes.</p>
-<section><small>01 &nbsp; INVENTORY &nbsp; / &nbsp; 10,000 SIMULATIONS</small><h2>How many units should arrive early?</h2>
+<p>Choose a fixed demand rate or use a short-history forecast. Change the assumptions to see when the recommendation changes.</p>
+<style>
+nav{display:flex;flex-wrap:wrap;gap:8px}nav a,button,.badge{display:inline-block;padding:9px 13px;border-radius:7px;background:#123761;color:white;text-decoration:none;font:600 14px system-ui;border:0;cursor:pointer}button,.badge{background:#007459}button:hover,nav a:hover{background:#185da0}section{scroll-margin-top:12px}pre{overflow:auto;background:#edf4fa;padding:12px;font-size:13px}#curve{width:100%;display:block}#band{color:#007459;font-weight:bold}.source{padding:12px;background:#eef7f4;border-left:4px solid #007459;margin:10px 0}#trace{display:flex;gap:4px;align-items:end;height:52px}#trace span{background:#2d659a;flex:1;border-radius:3px}#trace .masked{background:repeating-linear-gradient(45deg,#b63348,#b63348 2px,#ffdfe2 2px,#ffdfe2 4px)}details{margin:12px 0}a{overflow-wrap:anywhere}
+</style>
+<nav><a href="#inventory">01 Inventory</a><a href="#holdout">02 PPC holdout</a><a href="#cold">03 Cold-start demand</a><a href="#inspect">Code &amp; SQL</a><a href="../command/">Operations terminal ↗</a></nav>
+<section id="inventory"><small>01 &nbsp; INVENTORY &nbsp; / &nbsp; 10,000 SIMULATIONS</small><h2>How many units should arrive early?</h2>
 <p>50 units on hand. Rush delivery after 5 days, regular delivery after 30 days. Budget $1,050.</p>
-<label>Units per day <select id="daily"><option>4</option><option selected>5</option><option>6</option></select></label>
+<div id="active" class="source"></div><a href="#cold">Choose a Chronos forecast ↓</a> <button id="manual">Use fixed rate</button><br><label>Units per day <select id="daily"><option>4</option><option selected>5</option><option>6</option></select></label>
 <label>Maximum risk <select id="cap"><option>5%</option><option selected>10%</option><option>20%</option><option>50%</option></select></label>
 <div id="decision" aria-live="polite"></div>
 <p>Risk is the chance of at least one unmet unit before the regular delivery. Gain is expected contribution versus waiting.</p>
 <table><thead><tr><th>Units</th><th>Cash</th><th>Gain</th><th>Risk</th></tr></thead><tbody id="lots"></tbody></table>
-<details><summary>Model assumptions</summary>Poisson demand, seed 42. Each recovered unit earns $7 before ads. Each expedited unit costs $2 extra and ties up $5 in product cost. Each leftover incurs $0.50. The model selects the highest positive mean gain under both caps. Demand is assumed known.</details></section>
-<section><small>02 &nbsp; PPC &nbsp; / &nbsp; MATCHED HOLDOUT</small><h2>Does higher spend pay for itself?</h2>
+<details><summary>Model assumptions</summary>Fixed mode uses Poisson demand, seed 42. Each recovered unit earns $7 before ads. Each expedited unit costs $2 extra and ties up $5 in product cost. Each leftover incurs $0.50. The model selects the highest positive mean gain under both caps. Fixed mode uses a specified rate. Forecast mode substitutes the simulated paths from scenario 03.</details></section>
+<section id="holdout"><small>02 &nbsp; PPC &nbsp; / &nbsp; MATCHED HOLDOUT</small><h2>Does higher spend pay for itself?</h2>
 <p>36 simulated pairs of product clusters over 28 days. Control spend is $200 per cluster. The test adds $40. Each unit contributes $7 before ads.</p>
 <label>Extra spend per test cluster <select id="cost"><option>10</option><option>20</option><option selected>40</option><option>60</option></select> USD</label>
 <div id="result" aria-live="polite"></div><div id="axis"><i></i><em></em></div>
 <div style="display:flex;justify-content:space-between"><span>−$60</span><span>$0</span><span>+$60</span></div>
 <p>Green marks the mean. Blue shows the paired 95% t interval. Changing cost holds sales fixed for sensitivity analysis. Only the $40 setting uses the original test spend.</p>
 <details><summary>Decision rule and power</summary>Require a positive lower bound and an inventory review before expansion. If the upper bound is negative, reverse the increase. Otherwise retain the original budget. Planning for a $20 effect and $40 paired standard deviation requires <span id="power"></span> pairs at 80% power and 5% two-sided significance.</details></section>
-<a href="https://github.com/tdth89/amz/tree/main/lab">Inspect Python models and tests</a>
+<section id="cold"><small>03 &nbsp; COLD-START DEMAND &nbsp; / &nbsp; CHRONOS-BOLT SMALL</small>
+<h2>What if the demand rate is unknown?</h2>
+<p>Select a short-history SKU to inspect its forecast. Apply it to the same 50-unit warehouse and $1,050 rush budget as scenario 01.</p>
+<label>Forecast SKU <select id="sku"></select></label>
+<p id="hist"></p><div id="trace"></div>
+<p><small>Daily sales in blue · Hatched days masked for possible stockouts</small></p>
+<svg id="curve" viewBox="0 0 600 205" role="img" aria-label="Daily forecast, median line and P10 to P90 interval"></svg>
+<small>Daily units · Green median · Blue P10–P90 band</small>
+<div class="source"><b>30-day demand across 10,000 simulated paths</b><div id="band"></div></div>
+<button id="apply">Apply forecast to scenario 01 ↑</button>
+<details><summary>Where the uncertainty comes from</summary><p>Python runs the pretrained model offline. The page loads the first 30 of 42 forecast days, aligned to the regular delivery. Each path uses a shared normal factor and daily noise with latent correlation 0.25. This illustrative dependence assumption affects tail risk. Quantile interpolation uses finite tails and whole units. The total percentiles come from simulated paths.</p>
+<p>Zero ending stock flags potential censoring. SKU history informs demand only. Cash, on-hand stock and delivery dates stay fixed for comparison.</p>
+<a href="https://github.com/tdth89/amz/blob/main/forecasting/README.md">See the separate 42-day replenishment benchmark</a></details></section>
+<section id="inspect"><small>REPRODUCIBILITY &nbsp; / &nbsp; PYTHON · SQL · PYTEST</small><h2>Inspect the calculations</h2>
+<a class="badge" href="https://github.com/tdth89/amz/blob/main/lab/coverage.txt">37 tests passed · 84% statement coverage ↗</a>
+<p>Snapshot across four Python modules. <a href="https://github.com/tdth89/amz/tree/main/lab/tests">Lab tests</a> · <a href="https://github.com/tdth89/amz/blob/main/forecasting/tests/test_engine.py">Forecast tests</a></p>
+<p id="sources"></p>
+<details><summary>SQL · Preserve sales and mask stockouts</summary><pre id="availability"></pre></details>
+<details><summary>SQL · Calculate 36 matched differences</summary><pre id="holdoutQuery"></pre></details>
+<a href="https://github.com/tdth89/amz/tree/main/lab">Reproduce the demo on GitHub ↗</a></section>
 <script>
 const data=__MODEL__, el=id=>document.getElementById(id), usd=x=>(x<0?'−':'')+'$'+Math.abs(x).toFixed(2);
+let applied='';
+const base='https://github.com/tdth89/amz/blob/main/';
+el('sources').innerHTML=[['Forecast engine','src/forecasting/chronos_engine.py'],['Path simulation','lab/cold.py'],['Rush economics','lab/bridge.py'],['Matched test','lab/ppc.py'],['Daily forecasts','forecasting/daily.csv'],['SKU history','forecasting/history.csv']].map(([n,url])=>'<a href="'+base+url+'">'+n+'</a>').join(' · ');
+el('availability').textContent=data.availability;el('holdoutQuery').textContent=data.holdout;
+for(const sku of Object.keys(data.cold)) el('sku').add(new Option(sku,sku));
+el('sku').value='SYN-07';
+function chart(){
+const r=data.cold[el('sku').value],h=r.history,peak=Math.max(...h,1);
+el('hist').textContent=h.length+' history days · '+h.filter(x=>x===null).length+' masked · '+h.filter(x=>x!==null).length+' usable';
+el('trace').innerHTML=h.map((x,i)=>'<span title="Day '+(i+1)+' · '+(x===null?'masked':x+' sold')+'" class="'+(x===null?'masked':'')+'" style="height:'+(x===null?48:Math.max(2,x/peak*50))+'px"></span>').join('');
+const max=Math.ceil(Math.max(...r.daily.map(x=>x[4]),1)),pts=k=>r.daily.map((v,i)=>(40+i*18.6)+','+(168-146*v[k]/max));
+el('curve').innerHTML='<path d="M40 22V168H580" fill="none" stroke="#93abc1"/><polygon fill="#cee4fa" points="'+pts(0).concat(pts(4).reverse()).join(' ')+'"/><polyline fill="none" stroke="#007459" stroke-width="4" points="'+pts(2).join(' ')+'"/><g fill="#123761" font-size="18"><text x="6" y="28">'+max+'</text><text x="10" y="170">0</text><text x="40" y="194">Day 1</text><text x="275" y="194">Day 15</text><text x="518" y="194">Day 30</text></g>';
+el('band').textContent=['P10','P50','P90'].map((x,i)=>x+'  '+r.totals[i]).join('   ·   ')+' units';
+}
+el('apply').onclick=()=>{applied=el('sku').value;draw();location.hash='inventory'};
+el('manual').onclick=()=>{applied='';draw()};chart();
 function draw(){
-const rows=data.stock[el('daily').value], cap=parseFloat(el('cap').value)/100;
+el('daily').disabled=!!applied;el('manual').hidden=!applied;
+el('active').textContent=applied?'Chronos-Bolt · '+applied+' · 30-day P50 '+data.cold[applied].totals[1]+' units':'Fixed rate · Poisson demand';
+
+const rows=applied?data.cold[applied].rows:data.stock[el('daily').value], cap=parseFloat(el('cap').value)/100;
 const pick=rows.filter(r=>r[2]<=cap&&r[1]>0).sort((a,b)=>b[1]-a[1])[0];
 el('decision').innerHTML=pick?'<strong>Review a rush order of '+pick[0]+' units</strong><br>'+usd(pick[1])+' expected gain · '+(pick[2]*100).toFixed(2)+'% risk':'<strong>Escalate sourcing</strong><br>No profitable lot meets both limits.';
-el('lots').innerHTML=rows.filter(r=>r[0]>=60||r===pick).map(r=>'<tr class="'+(r===pick?'best':'')+'"><td>'+r[0]+'</td><td>$'+r[0]*7+'</td><td>'+usd(r[1])+'</td><td class="'+(r[2]>cap?'risk':'')+'">'+(100*r[2]).toFixed(2)+'%</td></tr>').join('');
+el('lots').innerHTML=rows.map(r=>'<tr class="'+(r===pick?'best':'')+'"><td>'+r[0]+'</td><td>$'+r[0]*7+'</td><td>'+usd(r[1])+'</td><td class="'+(r[2]>cap?'risk':'')+'">'+(100*r[2]).toFixed(2)+'%</td></tr>').join('');
 const p=data.ppc,d=p.spend-Number(el('cost').value),lo=p.low+d,hi=p.high+d,m=p.mean+d;
 el('result').innerHTML='<strong>'+(lo>0?'Review inventory before scaling':hi<0?'Reverse the increase':'Keep the original budget')+'</strong><br>'+usd(m)+' per cluster · 95% interval from '+usd(lo)+' to '+usd(hi);
 document.querySelector('i').style.cssText='left:'+(lo+60)/1.2+'%;width:'+(hi-lo)/1.2+'%';
 document.querySelector('em').style.left=(m+60)/1.2+'%';el('power').textContent=data.power;
 }
-document.onchange=draw;draw()
+document.onchange=()=>{chart();draw()};draw()
 </script></html>

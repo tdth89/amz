@@ -2,12 +2,16 @@
 
 import json
 from pathlib import Path
+from .cold import build, sql
 from .bridge import Case, solve
 from .ppc import sample, analyze, required_pairs
 
 if __name__ == "__main__":
     root = Path(__file__).parent
     model = dict(
+        cold=build(),
+        availability=sql("availability"),
+        holdout=sql("holdout"),
         stock={d: solve(Case(daily=d))[0] for d in [4, 5, 6]},
         ppc=analyze(*sample()),
         power=required_pairs(),
